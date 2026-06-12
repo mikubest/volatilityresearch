@@ -1,0 +1,28 @@
+market:
+  underlying: "588000"
+  risk_free_rate: 0.018
+  dividend_yield: 0.0
+  historical_volatility: 0.28
+
+data:
+  source: "sample"  # sample 或 akshare
+  max_spread_pct: 0.25
+  min_volume: 10
+
+position:
+  contract_code: "MOCK-P-202607-0.900"
+  entry_price: 0.035
+  quantity: 10000
+  side: "long"
+
+report:
+  reports_dir: "storage/reports"
+  archive_html: true
+  archive_markdown: true
+  archive_context_json: true
+
+ai:
+  enabled: false
+  provider: "deepseek"  # openai 或 deepseek
+  model: "deepseek-chat"
+  api_key_env: "DEEPSEEK_API_KEY"

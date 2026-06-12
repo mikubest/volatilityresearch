@@ -1,0 +1,16 @@
+market:
+  underlying: "588000"
+  risk_free_rate: 0.018
+  dividend_yield: 0.0
+  historical_volatility: 0.28
+
+data:
+  source: "akshare"
+  max_spread_pct: 0.25
+  min_volume: 10
+
+ai:
+  enabled: true
+  provider: "deepseek"
+  model: "deepseek-v4-flash"
+  api_key_env: "DEEPSEEK_API_KEY"

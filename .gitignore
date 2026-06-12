@@ -1,0 +1,22 @@
+config.local.yaml
+config.yaml
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+
+# Credentials and private keys
+*.pem
+*.key
+credentials.*
+secrets.*
+
+# Generated research artifacts
+storage/*.sqlite
+storage/*.db
+storage/latest_report.html
+storage/latest_report.md
+storage/latest_analysis.csv
+storage/underlying_volatility.csv
+storage/reports/
